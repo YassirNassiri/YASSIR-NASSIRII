@@ -1,0 +1,21 @@
+body{
+    font-family:Arial;
+    background-color:#55e0bdd0;
+}
+.container{
+    width: 60%;
+    margin: auto;
+    background:#98481733;
+    padding: 90px;
+}
+h1{
+    text-align: center;
+    color: rgba(0, 0, 0, 0.715);
+}
+h2{
+    color: rgb(28, 79, 34);
+    border-bottom: 2px solid lightblue;
+}
+p{
+    font-size: 14px;
+}
